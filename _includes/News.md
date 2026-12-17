@@ -1,5 +1,10 @@
 <div class="news-list">
   <div class="news-item">
+    <div class="news-date">2026/12</div>
+    <div class="news-content">One paper got accepted for ICLR 2027. Congratulations to all collaborators!🎉</div>
+  </div>
+  
+  <div class="news-item">
     <div class="news-date">2026/10</div>
     <div class="news-content">I got the Top Reviewer Award in NeurIPS 2026!</div>
   </div>
