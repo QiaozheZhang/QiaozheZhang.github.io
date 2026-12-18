@@ -1,5 +1,5 @@
 <!-- -->
-- <span class="badge">Preprint</span> **Beyond the Matrix Sign: Quadratic Spectral Descent** <br>
+- <span class="badge">ICLR 2027</span> **Beyond the Matrix Sign: Quadratic Spectral Descent** <br>
   <span class="underline"><b>Qiaozhe Zhang</b></span>, Jun Sun, Yingzhuang Liu <br>
   The Fifteenth International Conference on Learning Representations (ICLR), 2027  <br>
   <div class="newbadges" id="tabs" data-open="">
