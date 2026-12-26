@@ -488,6 +488,16 @@ footer {
   }
 }
 
+.paper-authors a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.paper-authors a:hover {
+    color: #3679bd;
+    text-decoration: underline;
+}
 
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
