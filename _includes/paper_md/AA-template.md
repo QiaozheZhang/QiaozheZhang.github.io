@@ -12,5 +12,3 @@
   </div>
   <div id="bib" class="bibbox"><pre><code class="language-bibtex">BIB</code></pre></div>
   <div id="abstract" class="bibbox"><pre><code class="language-bibtex">ABS</code></pre></div>
-
-{% include paper_md/author_links.md %}
