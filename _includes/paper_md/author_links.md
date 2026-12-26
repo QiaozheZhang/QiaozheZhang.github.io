@@ -1,5 +1,4 @@
 [Qiaozhe Zhang]: https://qiaozhezhang.com/
-{:target="_blank" rel="noopener noreferrer"}
 
 [Jun Sun]: https://hust.teacher.360eol.com/teacherBasic/preview?teacherType=&teacherId=15979
 {:target="_blank" rel="noopener"}
